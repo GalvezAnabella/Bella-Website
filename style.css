@@ -1,0 +1,100 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5; 
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-card {
+  background: pink;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 450px;
+  overflow: hidden;
+}
+
+/* Facebook-style Cover Photo */
+.header-accent {
+  height: 160px;
+  background-color: #9932cc;
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.5)), 
+                    url('https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=500&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  padding: 0 20px 20px 20px;
+  position: relative;
+  text-align: center;
+}
+
+.img-container {
+  width: 130px;
+  height: 130px;
+  margin: -65px auto 10px auto; 
+  position: relative;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  background-color: #eee; 
+  display: block;
+}
+
+.name-section {
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #8b0000; /* Solid black-grey for the name */
+  font-weight: 700;
+}
+
+/* COLOR CHANGE: Visiting Lecturer */
+.work-title {
+  color: black; /* Fresh Yellow-Green */
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 5px;
+  display: block;
+}
+
+.details {
+  text-align: left;
+  border-top: 1px solid #ced0d4;
+  padding-top: 15px;
+}
+
+.detail-row {
+  margin-bottom: 15px;
+}
+
+/* COLOR CHANGE: Labels (Degree Earned, Address, etc.) */
+.label {
+  font-size: 11px;
+  font-weight: 700;
+  color: blue; /* Dark Orchid for labels */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  display: block;
+}
+
+/* COLOR CHANGE: The actual info text */
+.value {
+  font-size: 15px;
+  color: green; /* Navy grey for readability */
+  font-weight: 500;
+  display: block;
+}
